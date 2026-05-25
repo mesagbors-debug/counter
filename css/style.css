@@ -1,0 +1,161 @@
+/* Reset all default browser margins and padding to 0 for all elements */
+* {
+    /* Remove default margin from all elements */
+    margin: 0;
+    /* Remove default padding from all elements */
+    padding: 0;
+    /* Use border-box sizing so padding and borders are included in the element's width and height */
+    box-sizing: border-box;
+}
+
+/* Style the body element that contains all visible content */
+body {
+    /* Set the font family to Arial or a generic sans-serif font as fallback */
+    font-family: Arial, sans-serif;
+    /* Set the background color to a light sage green (#c5e5d8) */
+    background-color: #c5e5d8;
+    /* Set minimum height to 100 viewport height to fill the entire screen */
+    min-height: 100vh;
+    /* Use flexbox display to center content */
+    display: flex;
+    /* Center content horizontally on the page */
+    justify-content: center;
+    /* Center content vertically on the page */
+    align-items: center;
+    /* Add 20px of padding on all sides */
+    padding: 20px;
+}
+
+/* Style the container div that holds all the counter content */
+.container {
+    /* Set background color to a lighter sage green (#d4f0e8) */
+    background-color: #d4f0e8;
+    /* Add 40px padding on all sides for spacing inside the container */
+    padding: 40px;
+    /* Round the corners of the container with 8px radius */
+    border-radius: 8px;
+    /* Set the maximum width of the container to 500px */
+    max-width: 500px;
+    /* Make the container take up 100% of its parent's width (up to max-width) */
+    width: 100%;
+    /* Add a subtle shadow effect below the container for depth */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* Style the h1 (heading level 1) element */
+h1 {
+    /* Set the font size to 2 times the default size (about 32px) */
+    font-size: 2em;
+    /* Add 20px of margin below the heading */
+    margin-bottom: 20px;
+    /* Set the text color to black */
+    color: #000;
+}
+
+/* Style paragraph elements */
+p {
+    /* Set the font size to 1 times the default size (normal) */
+    font-size: 1em;
+    /* Add 15px of margin below the paragraph */
+    margin-bottom: 15px;
+    /* Set the text color to dark gray (#333) */
+    color: #333;
+    /* Set line height to 1.6 times the font size for better readability */
+    line-height: 1.6;
+}
+
+/* Style strong (bold) elements */
+strong {
+    /* Set the font weight to bold */
+    font-weight: bold;
+}
+
+/* Style unordered list elements */
+ul {
+    /* Add 20px margin on the left side to indent the list */
+    margin-left: 20px;
+    /* Add 30px margin below the list */
+    margin-bottom: 30px;
+}
+
+/* Style list item elements */
+li {
+    /* Add 8px margin below each list item for spacing */
+    margin-bottom: 8px;
+    /* Set the text color to dark gray (#333) */
+    color: #333;
+    /* Set line height to 1.6 times the font size for readability */
+    line-height: 1.6;
+}
+
+/* Style the counter display div that shows the current counter value */
+.counter-display {
+    /* Set the font size to 4 times the default size (very large, about 64px) */
+    font-size: 4em;
+    /* Make the text bold and heavy weight */
+    font-weight: bold;
+    /* Center align the text horizontally */
+    text-align: center;
+    /* Add 40px margin above and below the display */
+    margin: 40px 0;
+    /* Set the text color to black */
+    color: #000;
+}
+
+/* Style the button group container that holds all buttons */
+.button-group {
+    /* Use flexbox display to arrange buttons horizontally */
+    display: flex;
+    /* Add 10px gap between buttons */
+    gap: 10px;
+    /* Center the buttons horizontally */
+    justify-content: center;
+    /* Allow buttons to wrap to the next line on small screens */
+    flex-wrap: wrap;
+}
+
+/* Style all button elements with the 'btn' class */
+.btn {
+    /* Add 10px padding on top/bottom and 16px padding on left/right */
+    padding: 10px 16px;
+    /* Set the font size to normal (1em) */
+    font-size: 1em;
+    /* Add a 2px solid border with gray color (#999) */
+    border: 2px solid #999;
+    /* Set the background color to light gray (#f5f5f5) */
+    background-color: #f5f5f5;
+    /* Set the text color to black */
+    color: #000;
+    /* Change the cursor to a pointer (hand) when hovering over buttons */
+    cursor: pointer;
+    /* Round the button corners with 4px radius */
+    border-radius: 4px;
+    /* Animate all property changes over 0.2 seconds with ease timing */
+    transition: all 0.2s ease;
+    /* Set the font weight to 500 (medium bold) */
+    font-weight: 500;
+}
+
+/* Style the button when the mouse hovers over it */
+.btn:hover {
+    /* Lighten the background color slightly on hover (#e8e8e8) */
+    background-color: #e8e8e8;
+    /* Darken the border color on hover (#666) */
+    border-color: #666;
+}
+
+/* Style the button when it is being clicked (active state) */
+.btn:active {
+    /* Scale the button down to 98% of its original size for a pressed effect */
+    transform: scale(0.98);
+    /* Darken the background color further (#d9d9d9) when clicked */
+    background-color: #d9d9d9;
+}
+
+/* Style the button when it has focus (selected/keyboard navigation) */
+.btn:focus {
+    /* Remove the default browser outline */
+    outline: none;
+    /* Add a custom focus ring (3px box-shadow) with a sage green color for visibility */
+    box-shadow: 0 0 0 3px rgba(100, 150, 130, 0.3);
+}

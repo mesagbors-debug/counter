@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Counter</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+    <!-- to hold all the counter content -->
+    <div class="container">
+        <!-- a heading that displays the project title -->
+        <h1>A Counter with Reset and Save</h1>
+        
+        <!--  a paragraph describing what the counter will do, with 'counter' in bold -->
+        <p>In this project you will build a <strong>counter</strong> with buttons to:</p>
+        <!-- Create an unordered list to show the features of the counter -->
+        <ul>
+            <!-- List item 1: Increase feature in bold -->
+            <li><strong>Increase</strong> the counter</li>
+            <!-- List item 2: Decrease feature in bold -->
+            <li><strong>Decrease</strong> the counter</li>
+            <!-- List item 3: Reset feature in bold -->
+            <li><strong>Reset</strong> the counter</li>
+            <!-- List item 4: Save feature in bold -->
+            <li><strong>Save</strong> the counter</li>
+            <!-- List item 5: Load feature in bold -->
+            <li><strong>Load</strong> the counter</li>
+        <!-- Close the unordered list -->
+        </ul>
+        
+        <!--  a div with id 'counterDisplay' that will show the current counter value, starting at 0 -->
+        <div class="counter-display" id="counterDisplay">0</div>
+        
+        <!--  a div with class 'button-group' to hold all the control buttons in a row -->
+        <div class="button-group">
+            <!--  a button with id 'increaseBtn' and class 'btn' that displays '+' symbol to increase counter -->
+            <button class="btn" id="increaseBtn">+</button>
+            <!--  a button with id 'decreaseBtn' and class 'btn' that displays '−' symbol to decrease counter -->
+            <button class="btn" id="decreaseBtn">-</button>
+            <!--  a button with id 'resetBtn' and class 'btn' that displays 'Reset' text to reset counter -->
+            <button class="btn" id="resetBtn">Reset</button>
+            <!--  a button with id 'saveBtn' and class 'btn' that displays 'Save' text to save counter value -->
+            <button class="btn" id="saveBtn">Save</button>
+            <!--  a button with id 'loadBtn' and class 'btn' that displays 'Load' text to load saved counter value -->
+            <button class="btn" id="loadBtn">Load</button>
+        <!-- Close the button group div -->
+        </div>
+    <!-- Close the container div -->
+    </div>
+    
+    <!-- Link the external JavaScript -->
+    <script src="js/script.js"></script>
+
+</body>
+</html>
